@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Make a blank attendance sheet and print it on A4 or US Letter."><title>Print Sign-In | Blank attendance sheets</title><link rel="stylesheet" href="./style.css"><link id="a4" rel="stylesheet" href="./a4.css" media="print"><link id="letter" rel="stylesheet" href="./letter.css" media="not all"></head>
+<body><header class="mast"><div class="shell brand"><span class="mark" aria-hidden="true">✓</span> Print Sign-In</div></header>
+<main class="shell"><div class="intro"><h1>A sign-in sheet, ready to print.</h1><p>Set up a blank sheet for a workshop, meeting, or community event. No sign-in names or signatures are entered here.</p></div>
+<div class="grid"><section class="panel setup" aria-labelledby="setup-title"><h2 id="setup-title">Sheet settings</h2>
+<form id="settings"><div class="fields">
+<label class="field">Event title<input name="title" maxlength="70" placeholder="Community workshop"></label>
+<div class="pair"><label class="field">Event date<input type="date" name="date"></label><label class="field">Location<input name="location" maxlength="60" placeholder="Community hall"></label></div>
+<div class="pair"><label class="field">Paper size<select name="paper"><option>A4</option><option>Letter</option></select></label><label class="field">Blank rows<input type="number" name="rows" value="16" min="5" max="24" step="1" required></label></div>
+<fieldset><legend>Optional columns</legend><label><input name="organization" type="checkbox"> Organization</label><label><input name="arrival" type="checkbox"> Arrival time</label></fieldset>
+</div><div class="actions"><button type="submit">Print / Save PDF</button><button type="button" class="secondary" id="sample">Use sample</button></div><p class="status" id="print-status" role="status">Print at 100% and turn off browser headers and footers.</p></form></section>
+<section class="panel preview-panel" aria-labelledby="preview-title"><h2 id="preview-title">Print preview</h2><p class="hint" id="paper-label"></p><article class="sheet preview" aria-label="Attendance sheet"><div class="sheet-header"><h3 id="sheet-title"></h3><p id="sheet-meta"></p></div><table><caption class="sr-only">Blank rows for participant names and signatures</caption><thead id="sheet-head"></thead><tbody id="sheet-body"></tbody></table></article></section></div>
+<footer class="footer">This tool works inside your browser. Nothing is stored or uploaded.</footer></main>
+<script type="module" src="./app.mjs"></script></body></html>
